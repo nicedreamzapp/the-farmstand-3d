@@ -100,7 +100,7 @@ This project is part of the **Divine Tribe / NiceDreamz** web ecosystem:
 
 ## Built with
 
-[A-Frame](https://aframe.io) · vanilla JS · [Claude](https://claude.com/claude-code) as pair programmer
+[A-Frame](https://aframe.io) · vanilla JS
 
 Made by [Nice Dreamz](https://www.youtube.com/@nicedreamzapps) in Humboldt County, California 🌲
 
