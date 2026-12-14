@@ -95,7 +95,7 @@ This project is part of the **Divine Tribe / NiceDreamz** web ecosystem:
 | **NiceDreamzWholesale.com** | [nicedreamzwholesale.com](https://nicedreamzwholesale.com) | Wholesale distribution of Divine Tribe products and hemp goods |
 | **TribeSeedBank.com** | [tribeseedbank.com](https://tribeseedbank.com) | Premium cannabis seed bank curated by the Divine Tribe community |
 | **MarijuanaUnion.com** | [marijuanaunion.com](https://marijuanaunion.com) | Cannabis community hub — news, culture, and advocacy |
-| **Disclosure Day** | [disclosureday.nicedreamzwholesale.com](https://disclosureday.nicedreamzwholesale.com) | Fan site for Spielberg's upcoming UFO film |
+| **Disclosure Day** | [disclosureday.nicedreamzwholesale.com](https://disclosureday.nicedreamzwholesale.com) | Fan site for Spielberg's UFO film |
 | **The Farmstand 3D** | [marijuanaunion.com/marketplace/](https://marijuanaunion.com/marketplace/) | Immersive 3D virtual cannabis marketplace built with A-Frame WebXR |
 
 ## Built with
