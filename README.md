@@ -111,3 +111,15 @@ MIT — take it, reskin it, throw your own festival. See [LICENSE](LICENSE).
 ---
 
 *Built with care by the [MarijuanaUnion](https://marijuanaunion.com) team, powered by [Divine Tribe](https://ineedhemp.com).*
+
+<!-- ND-MORE:START -->
+
+---
+
+### More from Nice Dreamz LLC
+
+This project is one of many open source tools, apps and hardware builds from Nice Dreamz LLC.
+
+**[See every project and app →](https://nicedreamzwholesale.com/software/)** · [This project's page](https://nicedreamzwholesale.com/software/the-farmstand-3d/) · [Local AI models](https://nicedreamzwholesale.com/software/local-ai-models/) · [Work with me](https://nicedreamzwholesale.com/software/work-with-me/) · [claude-code-local](https://github.com/nicedreamzapp/claude-code-local)
+
+<!-- ND-MORE:END -->
